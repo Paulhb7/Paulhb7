@@ -9,7 +9,7 @@
 
 <h2> 💬 &nbsp;About Me </h2>
 
-- I'm an Implementation Strategist & Forward Deployed Engineer at **H Company** in Paris, where I deploy computer-use agents for enterprise customers. Before that I was Senior AI Applied Engineer and AI Lab Tech Lead at Wavestone.
+- I'm a Senior AI Applied Engineer (FDE & research) & Computer Scientist at **H Company** in Paris, where I deploy computer-use agents for enterprise customers. Before that I was Senior AI Applied Engineer and AI Lab Tech Lead at Wavestone.
 - I co-founded **Inclusive Brains** and built **Prometheus BCI**, an open-source brain-computer interface that turns EEG, eye movements and facial expressions into commands. It was used at the **Paris 2024 Olympic torch relay** and for the first mind-written tweet and parliamentary amendment in France.
 - I hold degrees in engineering & AI from HEC Paris and École Polytechnique, where I now teach neuroscience & AI.
 - I build open-source tools on public science data: [Blinking Sky](https://github.com/Paulhb7/blinking-sky) (NASA SPHEREx), [OrphaFold](https://github.com/Paulhb7/orphafold) (rare diseases), [The Astronomists](https://github.com/Paulhb7/the-astronomists-nasa-space-app-challenge-2025) (exoplanets).
